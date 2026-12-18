@@ -3,7 +3,7 @@
 This is my OS concepts repo, where I document and practice key operating system fundamentals.  
 It includes notes, examples, and code snippets on topics like:
 
-- 🔹 Processes & Threads  
+- 🔹 Processes & Threads   
 - 🔹 CPU Scheduling  
 - 🔹 Memory Management  
 - 🔹 File Systems  
